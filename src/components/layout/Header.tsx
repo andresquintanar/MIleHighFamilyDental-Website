@@ -35,7 +35,7 @@ const Header: React.FC = () => {
             <div className="container mx-auto px-4 flex items-center justify-between">
                 {/* Logo */}
                 <Link to="/" className="flex items-center gap-2">
-                    <img src="/logo.png" alt="Mile High Family Dental" className="h-10 md:h-12 w-auto object-contain" />
+                    <img src="/logo.png" alt="Mile High Family Dental" className="h-16 md:h-20 w-auto object-contain" />
                 </Link>
 
                 {/* Desktop Navigation */}
@@ -47,11 +47,11 @@ const Header: React.FC = () => {
 
                 {/* CTA Buttons */}
                 <div className="hidden lg:flex items-center gap-4">
-                    <a href="tel:3035550123" className="flex items-center gap-2 text-brand font-medium hover:text-brand-dark">
+                    <a href="tel:3037775379" className="flex items-center gap-2 text-brand font-medium hover:text-brand-dark">
                         <Phone className="h-4 w-4" />
-                        <span>(303) 555-0123</span>
+                        <span>(303) 777-5379</span>
                     </a>
-                    <Button>Request Appointment</Button>
+                    <Button className="bg-brand text-white hover:bg-brand shadow-sm">Request Appointment</Button>
                 </div>
 
                 {/* Mobile Menu Button */}
@@ -96,10 +96,10 @@ const Header: React.FC = () => {
                                 </div>
 
                                 <div className="mt-6 pt-6 border-t border-slate-100 flex flex-col gap-4">
-                                    <Button className="w-full justify-center">Request Appointment</Button>
-                                    <a href="tel:3035550123" className="flex items-center justify-center gap-2 text-brand font-medium">
+                                    <Button className="w-full justify-center bg-brand text-white hover:bg-brand-dark shadow-sm">Request Appointment</Button>
+                                    <a href="tel:3037775379" className="flex items-center justify-center gap-2 text-brand font-medium">
                                         <Phone className="h-4 w-4" />
-                                        <span>(303) 555-0123</span>
+                                        <span>(303) 777-5379</span>
                                     </a>
                                 </div>
                             </div>

@@ -18,7 +18,7 @@ const ContactInfo: React.FC = () => {
                                 <MapPin className="h-6 w-6 text-brand mt-1" />
                                 <div>
                                     <h4 className="font-bold text-lg mb-1">Address</h4>
-                                    <p className="text-slate-300">123 Dental Way<br />Denver, CO 80202</p>
+                                    <p className="text-slate-300">1250 S Sheridan Blvd<br />Denver, CO 80232</p>
                                 </div>
                             </div>
 
@@ -26,7 +26,7 @@ const ContactInfo: React.FC = () => {
                                 <Phone className="h-6 w-6 text-brand mt-1" />
                                 <div>
                                     <h4 className="font-bold text-lg mb-1">Phone</h4>
-                                    <p className="text-slate-300">(303) 555-0123</p>
+                                    <p className="text-slate-300">(303) 777-5379</p>
                                 </div>
                             </div>
 
@@ -34,7 +34,10 @@ const ContactInfo: React.FC = () => {
                                 <Clock className="h-6 w-6 text-brand mt-1" />
                                 <div>
                                     <h4 className="font-bold text-lg mb-1">Hours</h4>
-                                    <p className="text-slate-300">Monday - Friday: 8:00 AM - 5:00 PM</p>
+                                    <p className="text-slate-300">
+                                        Mon - Fri: 9:00 AM - 3:00 PM<br />
+                                        Saturday: 8:00 AM - 9:00 AM
+                                    </p>
                                 </div>
                             </div>
                         </div>

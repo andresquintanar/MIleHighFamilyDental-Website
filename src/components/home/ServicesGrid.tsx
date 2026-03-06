@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Activity, Smile, Sparkles, Shield, Heart, Clock } from 'lucide-react';
+import { Activity, Smile, Sparkles, Shield, ClipboardList, Clock } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const services = [
@@ -29,10 +29,10 @@ const services = [
         href: '/services/emergency'
     },
     {
-        icon: Heart,
-        title: 'Pediatric Dentistry',
-        description: 'Gentle and fun dental care for children of all ages.',
-        href: '/services/pediatric'
+        icon: ClipboardList,
+        title: 'Dentures & Partials',
+        description: 'Custom-fitted solutions to restore your smile and ability to chew with confidence.',
+        href: '/services/dentures'
     },
     {
         icon: Clock,
@@ -44,7 +44,7 @@ const services = [
 
 const ServicesGrid: React.FC = () => {
     return (
-        <section className="py-20 bg-slate-50">
+        <section id="services-section" className="py-20 bg-slate-50 scroll-mt-24">
             <div className="container mx-auto px-4">
                 <div className="text-center mb-16">
                     <h2 className="text-3xl md:text-4xl font-heading font-bold text-secondary mb-4">Comprehensive Dental Services</h2>
